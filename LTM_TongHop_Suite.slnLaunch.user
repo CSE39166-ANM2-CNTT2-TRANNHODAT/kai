@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "LTM_TongHop_Client\\LTM_TongHop_Client.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "LTM_TongHop_Server\\LTM_TongHop_Server.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

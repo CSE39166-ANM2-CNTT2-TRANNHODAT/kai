@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LTM_TongHop_Client/LTM_TongHop_Client.csproj" />
+  <Project Path="LTM_TongHop_Server/LTM_TongHop_Server.csproj" />
+</Solution>

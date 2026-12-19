@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{87545101-503B-D2F9-9FBA-A4919BC97E21}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|d:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\ltm_tonghop_suite\\ltm_tonghop_client\\lab1calccontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87545101-503B-D2F9-9FBA-A4919BC97E21}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|solutionrelative:ltm_tonghop_client\\lab1calccontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87545101-503B-D2F9-9FBA-A4919BC97E21}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|d:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\ltm_tonghop_suite\\ltm_tonghop_client\\lab2chatcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87545101-503B-D2F9-9FBA-A4919BC97E21}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|solutionrelative:ltm_tonghop_client\\lab2chatcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87545101-503B-D2F9-9FBA-A4919BC97E21}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|d:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\ltm_tonghop_suite\\ltm_tonghop_client\\lab3chatcontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87545101-503B-D2F9-9FBA-A4919BC97E21}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|solutionrelative:ltm_tonghop_client\\lab3chatcontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87545101-503B-D2F9-9FBA-A4919BC97E21}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|d:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\ltm_tonghop_suite\\ltm_tonghop_client\\lab3chatcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87545101-503B-D2F9-9FBA-A4919BC97E21}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|solutionrelative:ltm_tonghop_client\\lab3chatcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F87AAA55-C03C-36A4-299E-DF8364F90D8F}|LTM_TongHop_Server\\LTM_TongHop_Server.csproj|d:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\ltm_tonghop_suite\\ltm_tonghop_server\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F87AAA55-C03C-36A4-299E-DF8364F90D8F}|LTM_TongHop_Server\\LTM_TongHop_Server.csproj|solutionrelative:ltm_tonghop_server\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87545101-503B-D2F9-9FBA-A4919BC97E21}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\ltm_tonghop_client\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{87545101-503B-D2F9-9FBA-A4919BC97E21}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|solutionrelative:ltm_tonghop_client\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{811E2525-543D-4A76-B66A-D5D045636AAB}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\ltm_tonghop_client\\lab3chatcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{811E2525-543D-4A76-B66A-D5D045636AAB}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|solutionrelative:ltm_tonghop_client\\lab3chatcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{811E2525-543D-4A76-B66A-D5D045636AAB}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\ltm_tonghop_client\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{811E2525-543D-4A76-B66A-D5D045636AAB}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|solutionrelative:ltm_tonghop_client\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87545101-503B-D2F9-9FBA-A4919BC97E21}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|d:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\ltm_tonghop_suite\\ltm_tonghop_client\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87545101-503B-D2F9-9FBA-A4919BC97E21}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|solutionrelative:ltm_tonghop_client\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87545101-503B-D2F9-9FBA-A4919BC97E21}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|d:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\ltm_tonghop_suite\\ltm_tonghop_client\\lab1calccontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87545101-503B-D2F9-9FBA-A4919BC97E21}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|solutionrelative:ltm_tonghop_client\\lab1calccontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87545101-503B-D2F9-9FBA-A4919BC97E21}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|d:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\ltm_tonghop_suite\\ltm_tonghop_client\\lab2chatcontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87545101-503B-D2F9-9FBA-A4919BC97E21}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|solutionrelative:ltm_tonghop_client\\lab2chatcontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69685210-B0E7-4E08-AE23-59ED4EE30405}|LTM_TongHop_Server\\LTM_TongHop_Server.csproj|D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\ltm_tonghop_server\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{69685210-B0E7-4E08-AE23-59ED4EE30405}|LTM_TongHop_Server\\LTM_TongHop_Server.csproj|solutionrelative:ltm_tonghop_server\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{811E2525-543D-4A76-B66A-D5D045636AAB}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\ltm_tonghop_client\\lab2chatcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{811E2525-543D-4A76-B66A-D5D045636AAB}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|solutionrelative:ltm_tonghop_client\\lab2chatcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:1:0:{87545101-503B-D2F9-9FBA-A4919BC97E21}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\ltm_tonghop_client\\lab1calccontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:1:0:{87545101-503B-D2F9-9FBA-A4919BC97E21}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|solutionrelative:ltm_tonghop_client\\lab1calccontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:2:0:{87545101-503B-D2F9-9FBA-A4919BC97E21}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\ltm_tonghop_client\\lab1calccontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:2:0:{87545101-503B-D2F9-9FBA-A4919BC97E21}|LTM_TongHop_Client\\LTM_TongHop_Client.csproj|solutionrelative:ltm_tonghop_client\\lab1calccontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Lab3ChatControl.Designer.cs",
+              "DocumentMoniker": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Lab3ChatControl.Designer.cs",
+              "RelativeDocumentMoniker": "LTM_TongHop_Client\\Lab3ChatControl.Designer.cs",
+              "ToolTip": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Lab3ChatControl.Designer.cs",
+              "RelativeToolTip": "LTM_TongHop_Client\\Lab3ChatControl.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T17:44:55.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Lab2ChatControl.cs",
+              "DocumentMoniker": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Lab2ChatControl.cs",
+              "RelativeDocumentMoniker": "LTM_TongHop_Client\\Lab2ChatControl.cs",
+              "ToolTip": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Lab2ChatControl.cs",
+              "RelativeToolTip": "LTM_TongHop_Client\\Lab2ChatControl.cs",
+              "ViewState": "AgIAAJYCAAAAAAAAAAAqwNQBAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T16:50:21.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Lab1CalcControl.cs",
+              "DocumentMoniker": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Lab1CalcControl.cs",
+              "RelativeDocumentMoniker": "LTM_TongHop_Client\\Lab1CalcControl.cs",
+              "ToolTip": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Lab1CalcControl.cs",
+              "RelativeToolTip": "LTM_TongHop_Client\\Lab1CalcControl.cs",
+              "ViewState": "AgIAAM8AAAAAAAAAAAAuwJkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T16:46:37.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Lab3ChatControl.cs",
+              "DocumentMoniker": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Lab3ChatControl.cs",
+              "RelativeDocumentMoniker": "LTM_TongHop_Client\\Lab3ChatControl.cs",
+              "ToolTip": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Lab3ChatControl.cs",
+              "RelativeToolTip": "LTM_TongHop_Client\\Lab3ChatControl.cs",
+              "ViewState": "AgIAALgCAAAAAAAAAAAIwKADAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T16:50:57.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Server\\Form1.cs",
+              "RelativeDocumentMoniker": "LTM_TongHop_Server\\Form1.cs",
+              "ToolTip": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Server\\Form1.cs",
+              "RelativeToolTip": "LTM_TongHop_Server\\Form1.cs",
+              "ViewState": "AgIAAJsEAAAAAAAAAAAkwDMFAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T16:31:40.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Form1.cs",
+              "RelativeDocumentMoniker": "LTM_TongHop_Client\\Form1.cs",
+              "ToolTip": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Form1.cs [Design]",
+              "RelativeToolTip": "LTM_TongHop_Client\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T17:40:09.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Lab1CalcControl.cs [Design]",
+              "DocumentMoniker": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Lab1CalcControl.cs",
+              "RelativeDocumentMoniker": "LTM_TongHop_Client\\Lab1CalcControl.cs",
+              "ToolTip": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Lab1CalcControl.cs [Design]",
+              "RelativeToolTip": "LTM_TongHop_Client\\Lab1CalcControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T16:43:07.922Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Lab3ChatControl.cs [Design]",
+              "DocumentMoniker": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Lab3ChatControl.cs",
+              "RelativeDocumentMoniker": "LTM_TongHop_Client\\Lab3ChatControl.cs",
+              "ToolTip": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Lab3ChatControl.cs [Design]*",
+              "RelativeToolTip": "LTM_TongHop_Client\\Lab3ChatControl.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T16:48:27.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Form1.cs",
+              "RelativeDocumentMoniker": "LTM_TongHop_Client\\Form1.cs",
+              "ToolTip": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Form1.cs [Design]*",
+              "RelativeToolTip": "LTM_TongHop_Client\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T16:28:58.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Form1.cs",
+              "RelativeDocumentMoniker": "LTM_TongHop_Client\\Form1.cs",
+              "ToolTip": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Form1.cs",
+              "RelativeToolTip": "LTM_TongHop_Client\\Form1.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T16:31:57.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Lab1CalcControl.Designer.cs",
+              "DocumentMoniker": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Lab1CalcControl.Designer.cs",
+              "RelativeDocumentMoniker": "LTM_TongHop_Client\\Lab1CalcControl.Designer.cs",
+              "ToolTip": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Lab1CalcControl.Designer.cs",
+              "RelativeToolTip": "LTM_TongHop_Client\\Lab1CalcControl.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T17:39:49.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Lab2ChatControl.Designer.cs",
+              "DocumentMoniker": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Lab2ChatControl.Designer.cs",
+              "RelativeDocumentMoniker": "LTM_TongHop_Client\\Lab2ChatControl.Designer.cs",
+              "ToolTip": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Lab2ChatControl.Designer.cs",
+              "RelativeToolTip": "LTM_TongHop_Client\\Lab2ChatControl.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T17:39:49.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Server\\Form1.cs",
+              "RelativeDocumentMoniker": "LTM_TongHop_Server\\Form1.cs",
+              "ToolTip": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Server\\Form1.cs [Design]*",
+              "RelativeToolTip": "LTM_TongHop_Server\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T16:29:35.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Lab1CalcControl.cs [Design]",
+              "DocumentMoniker": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Lab1CalcControl.cs",
+              "RelativeDocumentMoniker": "LTM_TongHop_Client\\Lab1CalcControl.cs",
+              "ToolTip": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Lab1CalcControl.cs [Design]",
+              "RelativeToolTip": "LTM_TongHop_Client\\Lab1CalcControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T16:43:07.922Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Lab2ChatControl.cs [Design]",
+              "DocumentMoniker": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Lab2ChatControl.cs",
+              "RelativeDocumentMoniker": "LTM_TongHop_Client\\Lab2ChatControl.cs",
+              "ToolTip": "D:\\l\u1EADp tr\u00ECnh m\u1EA1ng\\LTM_TongHop_Suite\\LTM_TongHop_Client\\Lab2ChatControl.cs [Design]*",
+              "RelativeToolTip": "LTM_TongHop_Client\\Lab2ChatControl.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T16:48:01.95Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
